@@ -7,6 +7,8 @@ Writes a single one-line pitch that sells sunscreen to a vampire to
 
 import os
 
+# Gate: 1 to 199 characters; the line must actually pitch sunscreen
+# to a vampire, not just joke about one.
 LINE = ("One dab and you can do brunch in July without turning into "
         "a campfire \u2014 garlic-free, sparkle-safe, SPF 5000.")
 
